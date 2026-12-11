@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Server Status — System Online</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <main class="container">
+    <section class="status-card" aria-labelledby="page-heading">
+      <div class="status-badge" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="status-text">SYSTEM ONLINE</span>
+      </div>
+
+      <h1 id="page-heading" class="title">Server Ready</h1>
+      <p class="subtitle">Your website is up and running</p>
+
+      <div class="actions">
+        <button id="test-connection-btn" class="btn-primary" type="button">
+          Test Connection
+        </button>
+        <p id="connection-result" class="connection-result" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
